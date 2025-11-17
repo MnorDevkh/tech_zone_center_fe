@@ -2,7 +2,7 @@
   <div class="about">
     <section class="page-hero">
       <div class="container">
-        <h1>About Code Rice Institute</h1>
+        <h1>About មជ្ឈមណ្ឌលតិចហ្សូន - TechZone Center</h1>
         <p>Building Tomorrow's Technology Leaders Today</p>
       </div>
     </section>

@@ -9,7 +9,7 @@
 
     <section class="intro-section">
       <div class="container">
-        <h2>Join Code Rice Institute</h2>
+        <h2>Join មជ្ឈមណ្ឌលតិចហ្សូន - TechZone Center</h2>
         <p class="intro-text">
           We welcome motivated individuals who are passionate about technology and eager to learn.
           Our admissions process is designed to be straightforward and supportive.

@@ -10,7 +10,7 @@
 
     <section class="welcome">
       <div class="container">
-        <h2 class="section-title">Welcome to Code Rice Institute</h2>
+        <h2 class="section-title">Welcome to មជ្ឈមណ្ឌលតិចហ្សូន - TechZone Center</h2>
         <p class="welcome-text">
           We are committed to providing world-class education in technology and innovation.
           Our programs are designed to prepare students for successful careers in the digital age.

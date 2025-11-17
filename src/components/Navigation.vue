@@ -2,7 +2,7 @@
   <nav class="navbar">
     <div class="nav-container">
       <router-link to="/" class="nav-logo">
-        <span class="logo-text">Code Rice Institute</span>
+        <span class="logo-text">មជ្ឈមណ្ឌលតិចហ្សូន - TechZone Center</span>
       </router-link>
 
       <button class="nav-toggle" @click="toggleMenu" :class="{ active: isMenuOpen }">

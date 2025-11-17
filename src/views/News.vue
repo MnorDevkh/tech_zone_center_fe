@@ -194,7 +194,7 @@ const updates = ref<NewsEvent[]>([
     title: 'New partnership announced with Tech Corp for internship opportunities',
     type: 'update',
     badge: '',
-    description: 'Code Rice Institute is excited to announce a new partnership with Tech Corp, providing exclusive internship opportunities for our students.',
+    description: 'មជ្ឈមណ្ឌលតិចហ្សូន - TechZone Center is excited to announce a new partnership with Tech Corp, providing exclusive internship opportunities for our students.',
     publish_date: '2025-10-08',
     is_published: true,
     created_at: new Date().toISOString(),

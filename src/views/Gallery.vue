@@ -3,7 +3,7 @@
     <section class="page-hero">
       <div class="container">
         <h1>Gallery</h1>
-        <p>Experience Life at Code Rice Institute</p>
+        <p>Experience Life at មជ្ឈមណ្ឌលតិចហ្សូន - TechZone Center</p>
       </div>
     </section>
 
